@@ -1,10 +1,16 @@
 import React from 'react';
-import { View, Text } from 'react-native';
+import { View, Text, Button } from 'react-native';
 
-const DonjeScreen =()=>{
-    return(
+const DonjeScreen = () => {
+    return (
         <View>
             <Text>Hello from DonjeScreen</Text>
+
+            <Button title="go to MainScreen">
+                onPress={() => navigation.navigate('MainScreen')}
+            </Button>
+                
+
         </View>
     );
 }
