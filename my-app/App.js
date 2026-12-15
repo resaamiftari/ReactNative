@@ -8,6 +8,8 @@ import { StyleSheet, Text, View } from 'react-native';
 import MainScreen from './screens/MainScreen';
 import DonjeScreen from './screens/DonjeScreen';
 import ResaScreen from './screens/ResaScreen';
+import MainScreen2 from './screens/MainScreen2';
+import MainScreen3 from './screens/MainScreen3';
 
 import { createStackNavigator } from '@react-navigation/stack';
 import { NavigationContainer } from '@react-navigation/native';
@@ -29,6 +31,17 @@ export default function App() {
 
          <Stack.Screen name="ResaScreen" 
          component={ResaScreen} />
+
+         <Stack.Screen
+            name="MainScreen2"
+           component={MainScreen2}
+
+        />
+        <Stack.Screen
+            name="MainScreen3"
+           component={MainScreen3}
+/> 
+
 
         </Stack.Navigator>
       

@@ -2,7 +2,7 @@ import React from 'react';
 import { View, Text,Button,StyleSheet } from 'react-native';
 import MovieCard from '../components/MovieCard';
 
-function MainScreen() {
+function MainScreen({navigation}) {
     return (
         <View style={styles.container}>
             <Text style={styles.title}>Hello from MainScreen</Text>
@@ -28,9 +28,26 @@ function MainScreen() {
                 rating={9.0}
             />
 
+            <Button
+             title="Go to MainScreen3"
+              onPress={() => navigation.navigate('MainScreen3')}
+/>
+              
+            <Button
+    title="Go to MainScreen2"
+    onPress={() => navigation.navigate('MainScreen2')}
+/>
+
             <Button title="go to DonjeScreen"
                 onPress={() => navigation.navigate('DonjeScreen')}
             />
+            <Button title="go to ResaScreen"
+                onPress={() => navigation.navigate('ResaScreen')}
+            />
+
+          
+
+
         </View>
     );
 }
