@@ -10,6 +10,8 @@ import DonjeScreen from './screens/DonjeScreen';
 import ResaScreen from './screens/ResaScreen';
 import MainScreen2 from './screens/MainScreen2';
 import MainScreen3 from './screens/MainScreen3';
+import MenuScreens from './screens/MenuScreens';
+import StudentsScreen from './screens/StudentsScreen';
 
 import { createStackNavigator } from '@react-navigation/stack';
 import { NavigationContainer } from '@react-navigation/native';
@@ -21,7 +23,7 @@ export default function App() {
     <NavigationContainer>
 
         <Stack.Navigator
-         initialRouteName="MainScreen">
+         initialRouteName="Menu">
 
          <Stack.Screen name="MainScreen" 
          component={MainScreen} />
@@ -40,8 +42,16 @@ export default function App() {
         <Stack.Screen
             name="MainScreen3"
            component={MainScreen3}
-/> 
+           /> 
 
+           <Stack.Screen
+            name="Menu"
+           component={MenuScreens}
+           /> 
+          <Stack.Screen
+            name="Students"
+           component={StudentsScreen}
+           /> 
 
         </Stack.Navigator>
       
